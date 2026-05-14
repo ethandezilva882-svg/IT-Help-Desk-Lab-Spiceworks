@@ -122,14 +122,11 @@ it-helpdesk-lab/
 ├── SOP.md
 └── evidence/
     ├── dashboard.png
-    ├── ticket-001-open.png
-    ├── ticket-001-closed.png
-    ├── ticket-002-open.png
-    ├── ticket-002-closed.png
-    ├── ticket-003-open.png
-    ├── ticket-003-closed.png
-    ├── ticket-004-open.png
+    ├── ticket-001-.png
+    ├── ticket-002-.png
+    ├── ticket-003-.png
     
+   
 ```
 
 ---
